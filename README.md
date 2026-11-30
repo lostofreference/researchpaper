@@ -73,6 +73,6 @@ The paper's reported values are based on the isolated-run summary data. The manu
 ## References
 
 - Drepper, Ulrich. 2007. _What Every Programmer Should Know about Memory_. Red Hat, Inc. https://people.freebsd.org/~lstewart/articles/cpumemory.pdf.
-- ECMA International. 2024. _ECMAScript 2024 Language Specification_. Standard ECMA-262, 15th ed. https://262.ecma-international.org/15.0/.
+- ECMA International. 2025. _ECMAScript 2025 Language Specification_. Standard ECMA-262, 15th ed. https://262.ecma-international.org/15.0/.
 - Node.js Foundation. 2025. _Node.js v22.14.0 Documentation_. https://nodejs.org/docs/v22.14.0/api/.
 - Pharr, Matt, and William R. Mark. 2012. “ispc: A SPMD Compiler for High-Performance CPU Programming.” In _Proceedings of Innovative Parallel Computing (InPar)_, 1–13. https://doi.org/10.1109/InPar.2012.6339601.
